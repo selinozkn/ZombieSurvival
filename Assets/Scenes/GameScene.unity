@@ -522,15 +522,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5608973260725713301, guid: f9d2ee850edfc034eb733da5b3a8c2e1, type: 3}
       propertyPath: normalBorderColor.b
-      value: 1
+      value: 0.91764706
       objectReference: {fileID: 0}
     - target: {fileID: 5608973260725713301, guid: f9d2ee850edfc034eb733da5b3a8c2e1, type: 3}
       propertyPath: normalBorderColor.g
-      value: 1
+      value: 0.8
       objectReference: {fileID: 0}
     - target: {fileID: 5608973260725713301, guid: f9d2ee850edfc034eb733da5b3a8c2e1, type: 3}
       propertyPath: normalBorderColor.r
-      value: 1
+      value: 0.7882353
       objectReference: {fileID: 0}
     - target: {fileID: 6635674621608381840, guid: f9d2ee850edfc034eb733da5b3a8c2e1, type: 3}
       propertyPath: m_Name
@@ -1459,27 +1459,27 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5608973260725713301, guid: f9d2ee850edfc034eb733da5b3a8c2e1, type: 3}
       propertyPath: clickBgColor.b
-      value: 1
+      value: 0.91764706
       objectReference: {fileID: 0}
     - target: {fileID: 5608973260725713301, guid: f9d2ee850edfc034eb733da5b3a8c2e1, type: 3}
       propertyPath: clickBgColor.g
-      value: 1
+      value: 0.8
       objectReference: {fileID: 0}
     - target: {fileID: 5608973260725713301, guid: f9d2ee850edfc034eb733da5b3a8c2e1, type: 3}
       propertyPath: clickBgColor.r
-      value: 0.8627451
+      value: 0.7882353
       objectReference: {fileID: 0}
     - target: {fileID: 5608973260725713301, guid: f9d2ee850edfc034eb733da5b3a8c2e1, type: 3}
       propertyPath: normalBgColor.b
-      value: 1
+      value: 0.91764706
       objectReference: {fileID: 0}
     - target: {fileID: 5608973260725713301, guid: f9d2ee850edfc034eb733da5b3a8c2e1, type: 3}
       propertyPath: normalBgColor.g
-      value: 1
+      value: 0.8
       objectReference: {fileID: 0}
     - target: {fileID: 5608973260725713301, guid: f9d2ee850edfc034eb733da5b3a8c2e1, type: 3}
       propertyPath: normalBgColor.r
-      value: 0.8627451
+      value: 0.7882353
       objectReference: {fileID: 0}
     - target: {fileID: 5608973260725713301, guid: f9d2ee850edfc034eb733da5b3a8c2e1, type: 3}
       propertyPath: hoverBorderColor.b
@@ -1495,15 +1495,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5608973260725713301, guid: f9d2ee850edfc034eb733da5b3a8c2e1, type: 3}
       propertyPath: normalBorderColor.b
-      value: 1
+      value: 0.91764706
       objectReference: {fileID: 0}
     - target: {fileID: 5608973260725713301, guid: f9d2ee850edfc034eb733da5b3a8c2e1, type: 3}
       propertyPath: normalBorderColor.g
-      value: 1
+      value: 0.8
       objectReference: {fileID: 0}
     - target: {fileID: 5608973260725713301, guid: f9d2ee850edfc034eb733da5b3a8c2e1, type: 3}
       propertyPath: normalBorderColor.r
-      value: 1
+      value: 0.7882353
       objectReference: {fileID: 0}
     - target: {fileID: 6635674621608381840, guid: f9d2ee850edfc034eb733da5b3a8c2e1, type: 3}
       propertyPath: m_Name
@@ -2706,15 +2706,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5608973260725713301, guid: f9d2ee850edfc034eb733da5b3a8c2e1, type: 3}
       propertyPath: normalBorderColor.b
-      value: 1
+      value: 0.91764706
       objectReference: {fileID: 0}
     - target: {fileID: 5608973260725713301, guid: f9d2ee850edfc034eb733da5b3a8c2e1, type: 3}
       propertyPath: normalBorderColor.g
-      value: 1
+      value: 0.8
       objectReference: {fileID: 0}
     - target: {fileID: 5608973260725713301, guid: f9d2ee850edfc034eb733da5b3a8c2e1, type: 3}
       propertyPath: normalBorderColor.r
-      value: 1
+      value: 0.7882353
       objectReference: {fileID: 0}
     - target: {fileID: 6635674621608381840, guid: f9d2ee850edfc034eb733da5b3a8c2e1, type: 3}
       propertyPath: m_Name
